@@ -850,6 +850,11 @@ main {
   font-weight: 500;
 }
 
+.pub-subhead {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.75rem;
+}
+
 /* ===== Project detail page: spec table + takeaway  ===== */
 .spec-table {
   width: 100%;
