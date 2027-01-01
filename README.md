@@ -2,37 +2,31 @@
 
 Source for **[vattanaryt.github.io/portfolio](https://vattanaryt.github.io/portfolio/)**.
 
-I develop fullstack robotics pipelines. Currently at UW's WEIRD Lab, supervised by
-PI Abhishek Gupta, I work on automating carbon fiber layup using bimanual arms,
-building the end-to-end system and developing the learning algorithms behind it.
+Robot Learning Researcher at UW's WEIRD Lab (PI: Abhishek Gupta), Jan 2026 – present.
 
 Contact: [vtevy@uw.edu](mailto:vtevy@uw.edu) ·
 [LinkedIn](https://www.linkedin.com/in/vattanary-tevy) ·
-[Resume (PDF)](resume/Vattanary_Tevy_Resume.pdf)
+[Resume, robot learning (PDF)](resume/Vattanary_Tevy_Resume_Robotics.pdf) ·
+[Resume, deployment (PDF)](resume/Vattanary_Tevy_Resume_Deployment.pdf)
 
 ## Selected work
 
-Each project has a longer write-up covering the hardware, the sensing, the control,
-and the learning, depending on what it touched. Those pages are still being revised
-and live on the `dev` branch rather than the published site.
-
 | Project | What it is |
 | --- | --- |
-| **Robot Learning with Bimanual Arms for Carbon Fiber Layup Automation**<br><sub>WEIRD Lab, UW · 2026 – present</sub> | Carbon fiber layup automation with a dexterous bimanual robot. |
-| **Production Robotic Perception Failure Analysis**<br><sub>Amazon Robotics · 2025</sub> | Perception inconsistency metrics to improve ML pipelines and the overall robotic system. |
-| **Self-Driving Materials Lab**<br><sub>UW Sun Lab · 2024 – 2025</sub> | Automated a self-driving lab environment for materials discovery. |
-| **First Portable Photoacoustic Ultrasound (PAUS) Clinical Imaging System**<br><sub>uWAMIT with GE HealthCare · 2024 – 2025</sub> | Adapted a GE HealthCare VE95 clinical scanner for portable photoacoustic-ultrasound imaging. |
+| **Force-aware diffusion policy for contact-rich manipulation**<br><sub>WEIRD Lab, UW · Jan 2026 – present</sub> | Imitation learning on a UR5e, with composite layup as one testbed. Zero-shot sim coverage about 91% vs. about 66% on 12 held-out molds. Preliminary hardware transfer (n=3). |
+| **Production robotic perception failure analysis**<br><sub>Amazon Robotics · Sep – Dec 2025</sub> | High-level description of confidential stereo-camera perception failure analysis. |
+| **Prototype PV-cell characterization subsystems**<br><sub>PowerLight Technologies · Jun – Sep 2025</sub> | Basic prototypes of an automated PV-cell test machine: cameras, InGaAs spectrometer, DAQ, PyQt GUI. |
+| **Self-driving thin-film deposition lab**<br><sub>UW Sun Lab · 2024 – 2025</sub> | ML pipelines and RGB concentration monitoring. Amazon Robotics Research Fellowship awarded for this work. |
 
-Earlier mechanical design, mechatronics, and systems engineering work is documented
-in [`projects/`](projects/): an automated PV cell test machine (Powerlight), a tunnel
-boring machine (Washington Hyperloop), an ultrasonic inspection probe end-effector
-(Boeing ARC), plus undergraduate landing gear and anti-sway control projects.
+Earlier work is listed on the homepage and documented in [`projects/`](projects/).
 
 ## Publication
 
-R. Shang, P. Lorraine, S. Smith, H. Chan, **V. Tevy**, I. Pelivanov, M. O'Donnell.
-"Real-time spectroscopic PAUS imaging integrated on a commercial scanner."
-*SPIE Photonics West*, Jan 2025.
+Kshitiz, Z. Hu, R. Wu, Y. Li, Y. Zhang, **V. Tevy**, et al.
+"Building Exploratory Robot VLAs via Adversarial Mid-Training."
+Accepted at ICLR 2027.
+
+JASA 2025 and SPIE Photonics West 2025 are listed on the site as conference presentations.
 
 ---
 
@@ -50,42 +44,22 @@ from, and `--bind 127.0.0.1` keeps it off the local network.
 ### Layout
 
 - `index.html` : the whole homepage. Hero, selected work, publications, earlier work.
-- `projects/*.html` : one technical deep-dive per project, linked from the homepage.
-- `resume/Vattanary_Tevy_Resume.pdf` : linked from the header, hero, and footer.
+- `projects/*.html` : one technical write-up per project, linked from the homepage.
+- `resume/` : current robot-learning and deployment resume PDFs.
 - `assets/css/style.css` : single stylesheet. The Google Fonts `@import` must stay on
   line 1, because CSS ignores an `@import` that appears after any rule.
 - `assets/js/main.js` : smooth scroll, and pausing off-screen decorative video.
 
-### Homepage project blocks
-
-The homepage stays minimal and the depth lives on the project pages. Each block is:
-
-1. `<h3>` : a short title naming the system, not the org.
-2. `.project-block-role` : org, role, dates.
-3. `.stack-bar` : five spans in fixed order (Hardware, Sensing, Control, Learning,
-   Deployment). Add `class="on"` to the stages the project actually covers.
-4. `.project-block-summary` : one or two sentences, readable by a non-specialist.
-5. `.project-block-bullets` : **Outcome** only. Everything else belongs on the
-   project page.
-6. `.project-block-footer` : tags and the `Details →` link.
-
-### Hidden sections
-
-Education, honors, and coursework are commented out in `index.html` rather than
-deleted, so they can be restored by removing the comment wrapper. Note that the
-coursework block has its own inner comments stripped to keep the wrapper valid,
-since HTML comments do not nest.
-
 ### Cache busting
 
 The stylesheet and resume links carry a `?v=<timestamp>` query string. **Bump it
-whenever `style.css` or the resume PDF changes**, otherwise returning visitors get
+whenever `style.css` or a resume PDF changes**, otherwise returning visitors get
 a stale cached copy from GitHub Pages:
 
 ```sh
 V=$(date +%Y%m%d%H%M)
 sed -i "s|style\.css?v=[0-9]*|style.css?v=$V|g" index.html projects/*.html
-sed -i "s|Vattanary_Tevy_Resume\.pdf?v=[0-9]*|Vattanary_Tevy_Resume.pdf?v=$V|g" index.html projects/*.html
+sed -i "s|Vattanary_Tevy_Resume[^\"?]*\.pdf?v=[0-9]*|Vattanary_Tevy_Resume_Robotics.pdf?v=$V|g" index.html projects/*.html
 ```
 
 ### Deploying
