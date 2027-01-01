@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Force-aware diffusion policy for contact-rich manipulation · Vattanary Tevy</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=202612312320" />
+  <title>Force-aware diffusion policy for contact-rich manipulation, Vattanary Tevy</title>
+  <link rel="stylesheet" href="../assets/css/style.css?v=202701012355" />
 </head>
 <body class="project-page">
   <header>
@@ -12,98 +12,39 @@
     <nav>
       <a href="../index.html#work">Work</a>
       <a href="../index.html#publications">Publications</a>
-      <a href="../resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202612312320" target="_blank" rel="noopener">Resume</a>
+      <a href="../resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202701012355" target="_blank" rel="noopener">Resume</a>
     </nav>
   </header>
 
   <main>
     <div class="project-hero">
       <h1>Force-aware diffusion policy for contact-rich manipulation</h1>
-      <p class="role">WEIRD Lab, University of Washington · Robot Learning Researcher · Jan 2026 – present</p>
+      <p class="role">WEIRD Lab (PI: Abhishek Gupta), University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
     </div>
 
-    <div class="gallery">
-      <video src="../assets/img/stringer_layup.mp4" muted playsinline loop autoplay aria-label="Composite layup testbed on the robot cell"></video>
-      <video src="../assets/img/geodude_gello_tool.mp4" muted playsinline loop autoplay aria-label="GELLO teleoperation setup"></video>
+    <div class="video-embed">
+      <iframe
+        src="https://drive.google.com/file/d/15eEjsddonw3-1JyVKt1-8lfPXnL651LG/preview"
+        title="Hardware eval on a UR5e sweeping a curved mold"
+        loading="lazy"
+        allow="autoplay"
+        allowfullscreen>
+      </iframe>
     </div>
+    <p class="video-caption">Hardware eval on a UR5e sweeping a curved mold</p>
 
     <section class="detail-section">
-      <h2>Problem</h2>
       <p>
-        Contact-rich manipulation on curved parts needs a policy that can stay in
-        contact without driving large force spikes. The work is imitation
-        learning: a force-aware diffusion policy, not reinforcement learning.
-        Composite layup is one testbed for the method.
-      </p>
-    </section>
-
-    <section class="detail-section">
-      <h2>Approach</h2>
-      <p>
-        The policy uses a surface-frame action space and a hybrid force/velocity
-        diffusion policy and controller. Training is in PyTorch on a GPU cluster
-        (SLURM). On hardware, the learned policy runs on a UR5e with ROS2, F/T
-        sensing, and RGB-D cameras.
-      </p>
-      <p>
-        Low-level control uses existing controllers: ACP admittance on UMI, and
-        impedance on GELLO. Those controllers were already in place. Hardware
-        teleoperation demonstrations were collected by teammates.
-      </p>
-      <div class="table-scroll">
-        <table class="spec-table">
-          <tr>
-            <th>Learning</th>
-            <td>Surface-frame action space; hybrid force/velocity diffusion policy (imitation learning, PyTorch/CUDA).</td>
-          </tr>
-          <tr>
-            <th>Simulation</th>
-            <td>MuJoCo pipeline with parametric curved molds, scripted experts, data export, training, and evaluation.</td>
-          </tr>
-          <tr>
-            <th>Hardware</th>
-            <td>UR5e / ROS2 policy training and evaluation, including safety guards and reproducible checkpoint tests.</td>
-          </tr>
-          <tr>
-            <th>Controllers</th>
-            <td>Existing ACP admittance (UMI) and impedance (GELLO). Not built as part of this work.</td>
-          </tr>
-        </table>
-      </div>
-    </section>
-
-    <section class="detail-section">
-      <h2>Simulation results</h2>
-      <p>
-        Trained on one mold and tested zero-shot on 12 held-out curved molds
-        (5 seeds each).
+        Designed a surface-frame action space for a force-aware (ACP-style compliance) diffusion policy. This is imitation learning in PyTorch/CUDA on a GPU cluster, run on a UR5e arm pressing and sweeping along curved molds.
       </p>
       <ul>
-        <li>Surface-frame hybrid force/velocity diffusion policy: about 91% surface coverage (90.7%) at about 21 N.</li>
-        <li>Standard Diffusion Policy baseline: about 66% coverage (65.5%), with force spikes above 100 N.</li>
-        <li>Few-shot, 8 demos on a hard unseen mold: 99.7% coverage with zero wrist collisions, vs. 91.0% for the baseline.</li>
+        <li>Built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos to test which action frames and geometry inputs drive performance. The same sim and test pipeline validates policies before hardware runs.</li>
+        <li>Zero-shot on 12 held-out sim molds (5 seeds): 90.7% surface coverage at ~21 N vs. 65.5% with &gt;100 N spikes for standard Diffusion Policy. Few-shot with 8 demos: 99.7% with no wrist collisions vs. 91.0%.</li>
+        <li>Own the UR5e hardware training and eval pipeline on existing ACP admittance / impedance controllers, with safety limits. Preliminary hardware transfer (n=3) on an unseen mold held contact through the full ~0.63 m pass, while the standard base-frame Diffusion Policy baseline lost contact partway through.</li>
       </ul>
     </section>
 
-    <section class="detail-section">
-      <h2>Hardware transfer</h2>
-      <p>
-        Preliminary hardware transfer, n=3, on an unseen mold. The surface-frame
-        policy maintained contact over about 0.63 m of travel. The base-frame
-        baseline lost contact partway through. These trials are preliminary.
-        Laser-profilometry-scored hardware results are not available yet.
-      </p>
-    </section>
-
-    <section class="detail-section">
-      <h2>Related publication</h2>
-      <p>
-        Co-author, "Building Exploratory Robot VLAs via Adversarial Mid-Training."
-        Accepted at ICLR 2027.
-      </p>
-    </section>
-
-    <a href="../index.html#weird-lab" class="back-link">← Selected work</a>
+    <a href="../index.html#weird-lab" class="back-link">Back to experience</a>
   </main>
 
   <script src="../assets/js/main.js"></script>
