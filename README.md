@@ -2,18 +2,18 @@
 
 Source for [vattanaryt.github.io/portfolio](https://vattanaryt.github.io/portfolio/).
 
-Robot-learning engineer (MS ME, UW) building force-aware diffusion policies for contact-rich manipulation, from MuJoCo ablations to UR5e hardware.
+I'm a robot-learning engineer (MS ME, UW). I train diffusion policies for contact-rich manipulation and run them on a UR5e.
 
-Contact: [vtevy@uw.edu](mailto:vtevy@uw.edu), [LinkedIn](https://www.linkedin.com/in/vattanary-tevy), [Resume (PDF)](resume/Vattanary_Tevy_Resume_Robotics.pdf)
+Contact: [vtevy@uw.edu](mailto:vtevy@uw.edu), [LinkedIn](https://www.linkedin.com/in/vattanary-tevy), [GitHub](https://github.com/VattanaryT), [Resume (PDF)](resume/Vattanary_Tevy_Resume_Robotics.pdf), [Deployment resume (PDF)](resume/Vattanary_Tevy_Resume_Deployment.pdf)
 
 ## Experience
 
-| Role | What it is |
+| Role | What I did |
 | --- | --- |
-| WEIRD Lab, Robot Learning Researcher, Jan 2026 to Present | Force-aware diffusion policy on a UR5e. Zero-shot 90.7% vs. 65.5% surface coverage on 12 held-out sim molds. |
-| Amazon Robotics, Robotics Data Scientist Intern, Sep 2025 to Dec 2025 | Perception consistency checks and chi-square tests on stereo-camera production data. |
-| PowerLight Technologies, Mechanical Engineering Intern, Jun 2025 to Sep 2025 | Prototype PV-cell test rig for the test and validation team. |
-| UW Sun Lab, ML Engineer and Researcher, 2024 to 2025 | Automated pipelines and RGB concentration monitoring. Amazon Robotics Research Fellow for this work. |
+| WEIRD Lab, Robot Learning Researcher, Jan 2026 to Present | Surface-frame diffusion policy on a UR5e. 90.7% versus 65.5% coverage on 12 held-out sim molds. |
+| Amazon Robotics, Robotics Data Scientist Intern, Sep 2025 to Dec 2025 | Root-caused month-long stereo-camera perception failures in under two weeks. |
+| UW Sun Lab, ML Engineer and Researcher, 2024 to 2025 | Automated pipelines and an RGB concentration monitor for a self-driving thin-film lab. |
+| PowerLight Technologies, Mechanical Engineering Intern, Jun 2025 to Sep 2025 | Basic prototypes of a PV-cell test rig. |
 
 ## Publication
 
@@ -30,7 +30,3 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory .
 ```
 
 GitHub Pages serves from `main`.
-
-## License
-
-MIT

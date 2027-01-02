@@ -4,43 +4,54 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Force-aware diffusion policy for contact-rich manipulation, Vattanary Tevy</title>
-  <link rel="stylesheet" href="../assets/css/style.css?v=202701012355" />
+  <meta name="description" content="I designed a surface-frame action space for a diffusion policy on a UR5e that presses and sweeps along curved molds." />
+  <meta property="og:title" content="Force-aware diffusion policy for contact-rich manipulation, Vattanary Tevy" />
+  <meta property="og:description" content="I designed a surface-frame action space for a diffusion policy on a UR5e that presses and sweeps along curved molds." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vattanaryt.github.io/portfolio/projects/weird-lab.html" />
+  <meta property="og:image" content="https://vattanaryt.github.io/portfolio/assets/img/weird_hardware_eval.jpg" />
+  <link rel="canonical" href="https://vattanaryt.github.io/portfolio/projects/weird-lab.html" />
+  <link rel="icon" href="../assets/img/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=202701020010" />
 </head>
 <body class="project-page">
   <header>
     <a href="../index.html" class="site-title">Vattanary Tevy</a>
     <nav>
-      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
       <a href="../index.html#publications">Publications</a>
-      <a href="../resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202701012355" target="_blank" rel="noopener">Resume</a>
+      <a href="../resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202701020010" target="_blank" rel="noopener">Resume</a>
     </nav>
   </header>
 
   <main>
     <div class="project-hero">
       <h1>Force-aware diffusion policy for contact-rich manipulation</h1>
-      <p class="role">WEIRD Lab (PI: Abhishek Gupta), University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
+      <p class="role">WEIRD Lab, University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
     </div>
 
     <div class="video-embed">
       <iframe
         src="https://drive.google.com/file/d/15eEjsddonw3-1JyVKt1-8lfPXnL651LG/preview"
-        title="Hardware eval on a UR5e sweeping a curved mold"
+        title="Preliminary hardware trial, my policy sweeping a curved mold on a UR5e"
         loading="lazy"
         allow="autoplay"
         allowfullscreen>
       </iframe>
     </div>
-    <p class="video-caption">Hardware eval on a UR5e sweeping a curved mold</p>
+    <p class="video-caption">Preliminary hardware trial, my policy sweeping a curved mold on a UR5e</p>
 
     <section class="detail-section">
       <p>
-        Designed a surface-frame action space for a force-aware (ACP-style compliance) diffusion policy. This is imitation learning in PyTorch/CUDA on a GPU cluster, run on a UR5e arm pressing and sweeping along curved molds.
+        I designed an action space that expresses the policy's movements relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
+      </p>
+      <p>
+        I built on an ACP-style compliance diffusion policy, which provides the force sensing and stiffness labels. My contribution is the surface-frame action space.
       </p>
       <ul>
-        <li>Built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos to test which action frames and geometry inputs drive performance. The same sim and test pipeline validates policies before hardware runs.</li>
-        <li>Zero-shot on 12 held-out sim molds (5 seeds): 90.7% surface coverage at ~21 N vs. 65.5% with &gt;100 N spikes for standard Diffusion Policy. Few-shot with 8 demos: 99.7% with no wrist collisions vs. 91.0%.</li>
-        <li>Own the UR5e hardware training and eval pipeline on existing ACP admittance / impedance controllers, with safety limits. Preliminary hardware transfer (n=3) on an unseen mold held contact through the full ~0.63 m pass, while the standard base-frame Diffusion Policy baseline lost contact partway through.</li>
+        <li>I built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos.</li>
+        <li>Tested without retraining on 12 held-out sim molds (5 seeds), it reached 90.7% coverage at about 21 N, versus 65.5% with spikes above 100 N for standard Diffusion Policy. With 8 demos, it reached 99.7% coverage with no wrist collisions, versus 91.0% for standard Diffusion Policy.</li>
+        <li>In three preliminary hardware trials on an unseen mold, the policy held contact through the full ~0.63 m pass, where the standard Diffusion Policy baseline lost contact.</li>
       </ul>
     </section>
 
