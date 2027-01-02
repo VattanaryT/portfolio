@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://vattanaryt.github.io/portfolio/assets/img/headshot.jpg" />
   <link rel="canonical" href="https://vattanaryt.github.io/portfolio/" />
   <link rel="icon" href="assets/img/favicon.png" type="image/png" />
-  <link rel="stylesheet" href="assets/css/style.css?v=202701020045" />
+  <link rel="stylesheet" href="assets/css/style.css?v=202701020055" />
 </head>
 <body>
   <header>
@@ -54,10 +54,16 @@
           <p class="project-block-role">WEIRD Lab, University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
         </div>
       </div>
-      <a class="video-card" href="projects/weird-lab.html">
-        <img src="assets/img/weird_eval_poster.jpg" alt="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e" />
-      </a>
-      <p class="project-block-caption">Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</p>
+      <div class="weird-gallery">
+        <figure>
+          <video src="assets/video/weird_eval_20s.mp4" poster="assets/img/weird_eval_poster.jpg" muted playsinline loop autoplay aria-label="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e"></video>
+          <figcaption>Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</figcaption>
+        </figure>
+        <figure>
+          <video src="assets/img/geodude_gello_tool.mp4" muted playsinline loop autoplay aria-label="GELLO teleoperation setup"></video>
+          <figcaption>GELLO teleoperation setup</figcaption>
+        </figure>
+      </div>
       <p class="project-block-summary">
         Designed an action space relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
       </p>
