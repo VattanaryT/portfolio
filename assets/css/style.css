@@ -498,6 +498,71 @@ main {
   margin-right: auto;
 }
 
+#powerlight .project-block-visuals.img-1 img {
+  width: auto;
+  max-width: 100%;
+  max-height: 420px;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.sun-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.sun-gallery img,
+.sun-gallery video {
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  display: block;
+  background: var(--surface);
+}
+
+.sun-gallery video {
+  background: var(--border);
+}
+
+.weird-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.weird-gallery figure {
+  margin: 0;
+}
+
+.weird-gallery .video-card,
+.weird-gallery .video-embed {
+  margin-bottom: 0.4rem;
+}
+
+.weird-gallery video {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  display: block;
+  background: var(--border);
+}
+
+.weird-gallery figcaption {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
 .project-block-visuals video {
   background: var(--border);
 }
@@ -1036,6 +1101,11 @@ footer.site-footer .contact-inline {
   }
 
   .project-block-visuals.img-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .sun-gallery,
+  .weird-gallery {
     grid-template-columns: 1fr;
   }
 }

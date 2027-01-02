@@ -2,13 +2,13 @@
 
 Source for [vattanaryt.github.io/portfolio](https://vattanaryt.github.io/portfolio/).
 
-I'm a robot-learning engineer (MS ME, UW). I train diffusion policies for contact-rich manipulation and run them on a UR5e.
+Robot-learning engineer (MS ME, UW). Teaching robots to handle contact-rich tasks and taking them from simulation onto real hardware.
 
 Contact: [vtevy@uw.edu](mailto:vtevy@uw.edu), [LinkedIn](https://www.linkedin.com/in/vattanary-tevy), [GitHub](https://github.com/VattanaryT), [Resume (PDF)](resume/Vattanary_Tevy_Resume_Robotics.pdf), [Deployment resume (PDF)](resume/Vattanary_Tevy_Resume_Deployment.pdf)
 
 ## Experience
 
-| Role | What I did |
+| Role | Work |
 | --- | --- |
 | WEIRD Lab, Robot Learning Researcher, Jan 2026 to Present | Surface-frame diffusion policy on a UR5e. 90.7% versus 65.5% coverage on 12 held-out sim molds. |
 | Amazon Robotics, Robotics Data Scientist Intern, Sep 2025 to Dec 2025 | Root-caused month-long stereo-camera perception failures in under two weeks. |

@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vattanary Tevy, Robot Learning Engineer</title>
-  <meta name="description" content="I am a robot-learning engineer. I train diffusion policies for contact-rich manipulation and run them on a UR5e." />
+  <meta name="description" content="Robot-learning engineer (MS ME, UW). Teaching robots to handle contact-rich tasks and taking them from simulation onto real hardware." />
   <meta property="og:title" content="Vattanary Tevy, Robot Learning Engineer" />
-  <meta property="og:description" content="I am a robot-learning engineer. I train diffusion policies for contact-rich manipulation and run them on a UR5e." />
+  <meta property="og:description" content="Robot-learning engineer (MS ME, UW). Teaching robots to handle contact-rich tasks and taking them from simulation onto real hardware." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vattanaryt.github.io/portfolio/" />
   <meta property="og:image" content="https://vattanaryt.github.io/portfolio/assets/img/headshot.jpg" />
   <link rel="canonical" href="https://vattanaryt.github.io/portfolio/" />
   <link rel="icon" href="assets/img/favicon.png" type="image/png" />
-  <link rel="stylesheet" href="assets/css/style.css?v=202701020020" />
+  <link rel="stylesheet" href="assets/css/style.css?v=202701020055" />
 </head>
 <body>
   <header>
@@ -32,7 +32,7 @@
       </div>
       <div class="hero-right">
         <p class="positioning">
-          I'm a robot-learning engineer (MS ME, UW). I train diffusion policies for contact-rich manipulation and run them on a UR5e. On 12 held-out molds in simulation, my surface-frame policy reached 90.7% coverage at about 21 N, versus 65.5% for standard Diffusion Policy, which spiked above 100 N.
+          I'm a robot-learning engineer (MS ME, UW). I teach robots to handle contact-rich tasks and take them from simulation onto real hardware.
         </p>
         <p class="positioning" style="font-size: 0.95rem; color: var(--text-muted);">
           I work at UW's WEIRD Lab with Prof. Abhishek Gupta. I'm a co-author on an ICLR 2027 paper on VLA mid-training and was an Amazon Robotics Research Fellow.
@@ -46,7 +46,6 @@
     </section>
 
     <h2 class="page-title" id="experience">Experience</h2>
-    <p class="page-subtitle">I work on robot learning, from simulation ablations to hardware evaluation.</p>
 
     <article class="project-block" id="weird-lab">
       <div class="project-block-header">
@@ -55,15 +54,21 @@
           <p class="project-block-role">WEIRD Lab, University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
         </div>
       </div>
-      <a class="video-card" href="projects/weird-lab.html">
-        <img src="assets/img/weird_eval_poster.jpg" alt="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e" />
-      </a>
-      <p class="project-block-caption">Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</p>
+      <div class="weird-gallery">
+        <figure>
+          <video src="assets/video/weird_eval_20s.mp4" poster="assets/img/weird_eval_poster.jpg" muted playsinline loop autoplay aria-label="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e"></video>
+          <figcaption>Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</figcaption>
+        </figure>
+        <figure>
+          <video src="assets/img/geodude_gello_tool.mp4" muted playsinline loop autoplay aria-label="GELLO teleoperation setup"></video>
+          <figcaption>GELLO teleoperation setup</figcaption>
+        </figure>
+      </div>
       <p class="project-block-summary">
-        I designed an action space that expresses the policy's movements relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
+        Designed an action space relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
       </p>
       <ul class="project-block-bullets">
-        <li>I built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos.</li>
+        <li>Built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos.</li>
         <li>Tested without retraining on 12 held-out sim molds (5 seeds), it reached 90.7% coverage at about 21 N, versus 65.5% with spikes above 100 N for standard Diffusion Policy.</li>
         <li>In three preliminary hardware trials on an unseen mold, the policy held contact through the full ~0.63 m pass, where the standard Diffusion Policy baseline lost contact.</li>
       </ul>
@@ -81,11 +86,11 @@
         </div>
       </div>
       <p class="project-block-summary">
-        I found the root cause of month-long stereo-camera perception failures in production data in under two weeks, which unblocked the engineering fix.
+        Root-caused month-long stereo-camera perception failures in production data in under two weeks, unblocking the engineering fix.
       </p>
       <ul class="project-block-bullets">
-        <li>I built Python data pipelines on AWS S3 and SQL for the team's perception monitoring and alerting.</li>
-        <li>I defined perception consistency checks and thresholds across segmentation, depth, and object dimensions.</li>
+        <li>Built Python data pipelines on AWS S3 and SQL for the team's perception monitoring and alerting.</li>
+        <li>Defined perception consistency checks and thresholds across segmentation, depth, and object dimensions.</li>
       </ul>
       <div class="project-block-footer">
         <span class="project-block-tags"><span>Computer Vision</span><span>Statistical Testing</span><span>Python</span><span>AWS S3</span><span>SQL</span></span>
@@ -99,14 +104,16 @@
           <p class="project-block-role">UW Sun Lab, ML Engineer and Researcher, 2024 to 2025</p>
         </div>
       </div>
-      <div class="project-block-visuals img-full">
-        <img src="assets/img/mara_architecture.png" alt="Diagram of the lab color pipeline and thin-film workflow" />
+      <div class="sun-gallery">
+        <img src="assets/img/mara_architecture.png" alt="MARA system architecture" />
+        <video src="assets/img/mara_demo.mp4" muted playsinline loop autoplay aria-label="MARA demo"></video>
+        <img src="assets/img/mara_workflow.jpg" alt="MARA experiment workflow" />
       </div>
       <p class="project-block-summary">
-        I built automated data pipelines and an RGB computer-vision concentration monitor that fed closed-loop decisions in a self-driving thin-film deposition lab.
+        Built automated data pipelines and an RGB computer-vision concentration monitor that fed closed-loop decisions in a self-driving thin-film deposition lab.
       </p>
       <ul class="project-block-bullets">
-        <li>I used Opentrons and Python to keep the lab running unattended.</li>
+        <li>Used Opentrons and Python to keep the lab running unattended.</li>
       </ul>
       <div class="project-block-footer">
         <span class="project-block-tags"><span>Computer Vision</span><span>Opentrons</span><span>Python</span></span>
@@ -124,10 +131,10 @@
         <img src="assets/img/powerlight_setup.jpg" alt="Prototype PV-cell test rig" />
       </div>
       <p class="project-block-summary">
-        I built basic prototypes of a PV-cell test rig to automate manual testing.
+        Built basic prototypes of a PV-cell test rig to automate manual testing.
       </p>
       <ul class="project-block-bullets">
-        <li>I designed prototype alignment fixtures in SolidWorks and built a PyQt GUI for running test sequences and logging sensor data.</li>
+        <li>Designed prototype alignment fixtures in SolidWorks and built a PyQt GUI for running test sequences and logging sensor data.</li>
       </ul>
       <div class="project-block-footer">
         <span class="project-block-tags"><span>DAQ</span><span>PyQt</span><span>SolidWorks</span></span>
@@ -136,13 +143,13 @@
 
     <section class="minor-section" id="publications">
       <h2>Publications</h2>
-      <p>I co-authored an ICLR 2027 paper on VLA mid-training.</p>
+      <p>Co-author on an ICLR 2027 paper on VLA mid-training.</p>
       <ul class="pub-list">
         <li>
           Kshitiz, Z. Hu, R. Wu, Y. Li, Y. Zhang, <strong>V. Tevy</strong>, K. Tayal, S. Yin, A. Onol, K. Arora, D. Shah, A. Gupta, Z. Erickson, A. Kumar.
           "Building Exploratory Robot VLAs via Adversarial Mid-Training."
           Accepted at ICLR 2027.
-          <span class="pub-contrib">My contribution was collecting laundry-folding demonstration data, running mid-training experiments, and running inference and evals.</span>
+          <span class="pub-contrib">Collected laundry-folding demonstration data, ran mid-training experiments, and ran inference and evals.</span>
         </li>
       </ul>
 
@@ -165,21 +172,20 @@
 
     <section class="minor-section" id="earlier-projects">
       <h2>Earlier projects</h2>
-      <p>These are earlier projects from before my robot-learning work.</p>
       <ul class="minor-list">
         <li id="uwamit">
           <strong>Photoacoustic ultrasound imaging system.</strong>
-          I worked on mechanical design and data acquisition for a portable photoacoustic ultrasound imaging system. Related conference presentations are listed under <a href="#publications">Publications</a>.
+          Mechanical design and data acquisition for a portable photoacoustic ultrasound imaging system. Related conference presentations are listed under <a href="#publications">Publications</a>.
           <span class="meta">uWAMIT, Jun 2024 to Mar 2025</span>
         </li>
         <li id="washington-hyperloop">
           <strong>Tunnel boring machine.</strong>
-          I integrated firmware, motors, sensing, and telemetry on a student-team tunnel boring machine. I also turned competition requirements into specs the team could design against.
+          Integrated firmware, motors, sensing, and telemetry on a student-team tunnel boring machine. Turned competition requirements into specs the team could design against.
           <span class="meta">Washington Hyperloop, Jan 2024 to Apr 2025</span>
         </li>
         <li id="boeing-arc">
           <strong>Probe end-effector for composite inspection.</strong>
-          I worked on robotic ultrasonic inspection of curved composite parts, where existing probes produced geometric artifacts. I redesigned the probe end-effector with a two-curve geometry.
+          Robotic ultrasonic inspection of curved composite parts, where existing probes produced geometric artifacts. Redesigned the probe end-effector with a two-curve geometry.
           <span class="meta">Boeing Advanced Research Center, May 2023 to Jun 2024</span>
         </li>
         <li id="design-build-fly">

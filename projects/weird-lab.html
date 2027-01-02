@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Force-aware diffusion policy for contact-rich manipulation, Vattanary Tevy</title>
-  <meta name="description" content="I designed a surface-frame action space for a diffusion policy on a UR5e that presses and sweeps along curved molds." />
+  <meta name="description" content="Surface-frame action space for a diffusion policy on a UR5e that presses and sweeps along curved molds." />
   <meta property="og:title" content="Force-aware diffusion policy for contact-rich manipulation, Vattanary Tevy" />
-  <meta property="og:description" content="I designed a surface-frame action space for a diffusion policy on a UR5e that presses and sweeps along curved molds." />
+  <meta property="og:description" content="Surface-frame action space for a diffusion policy on a UR5e that presses and sweeps along curved molds." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vattanaryt.github.io/portfolio/projects/weird-lab.html" />
   <meta property="og:image" content="https://vattanaryt.github.io/portfolio/assets/img/weird_eval_poster.jpg" />
   <link rel="canonical" href="https://vattanaryt.github.io/portfolio/projects/weird-lab.html" />
   <link rel="icon" href="../assets/img/favicon.png" type="image/png" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=202701020020" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=202701020055" />
 </head>
 <body class="project-page">
   <header>
@@ -30,31 +30,39 @@
       <p class="role">WEIRD Lab, University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
     </div>
 
-    <div class="video-embed">
-      <video
-        autoplay
-        muted
-        loop
-        playsinline
-        controls
-        preload="metadata"
-        poster="../assets/img/weird_eval_poster.jpg"
-        aria-label="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e">
-        <source src="../assets/video/weird_eval_20s.mp4" type="video/mp4" />
-      </video>
+    <div class="weird-gallery">
+      <figure>
+        <div class="video-embed">
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+            preload="metadata"
+            poster="../assets/img/weird_eval_poster.jpg"
+            aria-label="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e">
+            <source src="../assets/video/weird_eval_20s.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <figcaption>Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</figcaption>
+        <a class="video-full-link" href="https://drive.google.com/file/d/15eEjsddonw3-1JyVKt1-8lfPXnL651LG/view" target="_blank" rel="noopener">Full 2.7 minute eval</a>
+      </figure>
+      <figure>
+        <video src="../assets/img/geodude_gello_tool.mp4" muted playsinline loop autoplay aria-label="GELLO teleoperation setup"></video>
+        <figcaption>GELLO teleoperation setup</figcaption>
+      </figure>
     </div>
-    <p class="video-caption">Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</p>
-    <a class="video-full-link" href="https://drive.google.com/file/d/15eEjsddonw3-1JyVKt1-8lfPXnL651LG/view" target="_blank" rel="noopener">Full 2.7 minute eval</a>
 
     <section class="detail-section">
       <p>
-        I designed an action space that expresses the policy's movements relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
+        Designed an action space relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
       </p>
       <p>
-        I built on an ACP-style compliance diffusion policy, which provides the force sensing and stiffness labels. My contribution is the surface-frame action space.
+        Built on an ACP-style compliance diffusion policy, which provides the force sensing and stiffness labels. Contribution is the surface-frame action space.
       </p>
       <ul>
-        <li>I built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos.</li>
+        <li>Built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos.</li>
         <li>Tested without retraining on 12 held-out sim molds (5 seeds), it reached 90.7% coverage at about 21 N, versus 65.5% with spikes above 100 N for standard Diffusion Policy. With 8 demos, it reached 99.7% coverage with no wrist collisions, versus 91.0% for standard Diffusion Policy.</li>
         <li>In three preliminary hardware trials on an unseen mold, the policy held contact through the full ~0.63 m pass, where the standard Diffusion Policy baseline lost contact.</li>
       </ul>
