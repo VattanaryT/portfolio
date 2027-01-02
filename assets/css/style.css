@@ -498,6 +498,15 @@ main {
   margin-right: auto;
 }
 
+#powerlight .project-block-visuals.img-1 img {
+  width: auto;
+  max-width: 100%;
+  max-height: 420px;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .project-block-visuals video {
   background: var(--border);
 }
