@@ -1,7 +1,7 @@
-/* @import must precede all rules , keep this first. */
+/* @import must precede all rules — keep this first. */
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap");
 
-/* =========  Global theme , minimalist, recruiter-friendly  ========= */
+/* =========  Global theme — minimalist, recruiter-friendly  ========= */
 :root {
   /* University of Washington palette */
   --accent: #4b2e83;          /* Husky Purple */
@@ -428,7 +428,7 @@ main {
   line-height: 1.5;
 }
 
-/* ===== Maker portfolio , project blocks (image-heavy, full context)  ===== */
+/* ===== Maker portfolio — project blocks (image-heavy, full context)  ===== */
 .project-block {
   margin-bottom: 4rem;
   padding-bottom: 3rem;
@@ -484,10 +484,6 @@ main {
   border-radius: 6px;
   border: 1px solid var(--border);
   display: block;
-}
-
-.project-block-visuals.img-full {
-  grid-template-columns: 1fr;
 }
 
 /* Single-image blocks: smaller so one image isn’t oversized */
@@ -738,7 +734,7 @@ main {
   line-height: 1.55;
 }
 
-/* ===== Capability groups , the loop, stage by stage  ===== */
+/* ===== Capability groups — the loop, stage by stage  ===== */
 .skill-groups {
   display: grid;
   gap: 0.6rem;
@@ -763,7 +759,7 @@ main {
   line-height: 1.55;
 }
 
-/* ===== Stack coverage chips , which parts of the loop a project spans ===== */
+/* ===== Stack coverage chips — which parts of the loop a project spans ===== */
 .stack-bar {
   display: flex;
   flex-wrap: wrap;
@@ -857,59 +853,6 @@ main {
 .pub-subhead {
   font-size: 1rem;
   margin: 1.25rem 0 0.75rem;
-}
-
-.pub-contrib {
-  display: block;
-  margin-top: 0.35rem;
-}
-
-/* ===== Hardware eval video  ===== */
-.video-embed {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  margin: 0 0 0.5rem;
-  background: var(--border);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.video-embed video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  background: #000;
-}
-
-.video-full-link {
-  display: inline-block;
-  font-size: 0.85rem;
-  margin: 0 0 1rem;
-}
-
-.video-caption,
-.project-block-caption {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  margin-bottom: 0.75rem;
-}
-
-.video-card {
-  display: block;
-  margin-bottom: 1rem;
-}
-
-.video-card img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  border-radius: 6px;
-  border: 1px solid var(--border);
-  display: block;
 }
 
 /* ===== Project detail page: spec table + takeaway  ===== */
@@ -1016,10 +959,7 @@ footer.site-footer .contact-inline {
     width: 100%;
   }
 
-  .hero-side .hero-headshot,
-  .hero-headshot {
-    width: 140px;
-    height: 140px;
+  .hero-side .hero-headshot {
     margin: 0 auto 0.75rem;
   }
 

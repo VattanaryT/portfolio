@@ -3,21 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Amazon Robotics, Vattanary Tevy</title>
-  <meta name="description" content="This page moved to my portfolio homepage." />
-  <meta property="og:title" content="Amazon Robotics, Vattanary Tevy" />
-  <meta property="og:description" content="This page moved to my portfolio homepage." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vattanaryt.github.io/portfolio/index.html#amazon-robotics" />
-  <meta property="og:image" content="https://vattanaryt.github.io/portfolio/assets/img/headshot.jpg" />
-  <link rel="canonical" href="https://vattanaryt.github.io/portfolio/index.html#amazon-robotics" />
-  <link rel="icon" href="../assets/img/favicon.png" type="image/png" />
-  <meta http-equiv="refresh" content="0; url=../index.html#amazon-robotics" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=202701020020" />
+  <title>Production robotic perception failure analysis · Vattanary Tevy</title>
+  <link rel="stylesheet" href="../assets/css/style.css?v=202612312320" />
 </head>
-<body>
+<body class="project-page">
+  <header>
+    <a href="../index.html" class="site-title">Vattanary Tevy</a>
+    <nav>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202612312320" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </header>
+
   <main>
-    <p>This page moved to <a href="../index.html#amazon-robotics">Amazon Robotics</a>.</p>
+    <div class="project-hero">
+      <h1>Production robotic perception failure analysis</h1>
+      <p class="role">Amazon Robotics · Robotics Machine Learning Data Scientist Intern · Sep – Dec 2025</p>
+    </div>
+
+    <section class="detail-section">
+      <div class="callout">
+        This work is confidential. The description below stays at a high level:
+        no internal system names, datasets, or unpublished results.
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Problem</h2>
+      <p>
+        A production stereo camera–based robotic vision system was failing under
+        real-world noise. The internship focused on failure analysis and
+        evaluation of that perception stack.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>Approach</h2>
+      <ul>
+        <li>Designed perception inconsistency metrics for cross-model and stage-to-stage variability across segmentation, depth, and object-dimension outputs.</li>
+        <li>Built scalable offline Python analysis pipelines over AWS S3 and SQL to analyze production data, inform threshold tuning, and support ongoing monitoring and alerting.</li>
+        <li>Applied statistical hypothesis testing, including chi-square and independence tests, to validate observed failure modes.</li>
+      </ul>
+    </section>
+
+    <section class="detail-section">
+      <h2>Outcome</h2>
+      <ul>
+        <li>Confirmed the root cause of month-long perception issues in under two weeks, unblocking the engineering fix.</li>
+        <li>The Python pipelines over AWS S3 and SQL stayed in place for production monitoring and alerting.</li>
+      </ul>
+    </section>
+
+    <a href="../index.html#amazon-robotics" class="back-link">← Selected work</a>
   </main>
+
+  <script src="../assets/js/main.js"></script>
 </body>
 </html>

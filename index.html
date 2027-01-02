@@ -3,24 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vattanary Tevy, Robot Learning Engineer</title>
-  <meta name="description" content="I am a robot-learning engineer. I train diffusion policies for contact-rich manipulation and run them on a UR5e." />
-  <meta property="og:title" content="Vattanary Tevy, Robot Learning Engineer" />
-  <meta property="og:description" content="I am a robot-learning engineer. I train diffusion policies for contact-rich manipulation and run them on a UR5e." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://vattanaryt.github.io/portfolio/" />
-  <meta property="og:image" content="https://vattanaryt.github.io/portfolio/assets/img/headshot.jpg" />
-  <link rel="canonical" href="https://vattanaryt.github.io/portfolio/" />
-  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
-  <link rel="stylesheet" href="assets/css/style.css?v=202701020020" />
+  <title>Vattanary Tevy — Robot Learning &amp; Robotics Engineer</title>
+  <meta name="description" content="Robot learning and robotics engineer. Robot Learning Researcher at UW's WEIRD Lab, working on force-aware diffusion policies for contact-rich manipulation." />
+  <link rel="stylesheet" href="assets/css/style.css?v=202612312320" />
 </head>
 <body>
   <header>
     <a href="index.html" class="site-title">Vattanary Tevy</a>
     <nav>
-      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
       <a href="#publications">Publications</a>
-      <a href="resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202701020010" target="_blank" rel="noopener">Resume</a>
+      <a href="resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202612312320" target="_blank" rel="noopener">Resume</a>
     </nav>
   </header>
 
@@ -32,117 +25,178 @@
       </div>
       <div class="hero-right">
         <p class="positioning">
-          I'm a robot-learning engineer (MS ME, UW). I train diffusion policies for contact-rich manipulation and run them on a UR5e. On 12 held-out molds in simulation, my surface-frame policy reached 90.7% coverage at about 21 N, versus 65.5% for standard Diffusion Policy, which spiked above 100 N.
+          <strong>I've enjoyed developing fullstack robotics pipelines.</strong>
         </p>
         <p class="positioning" style="font-size: 0.95rem; color: var(--text-muted);">
-          I work at UW's WEIRD Lab with Prof. Abhishek Gupta. I'm a co-author on an ICLR 2027 paper on VLA mid-training and was an Amazon Robotics Research Fellow.
+          Currently at UW's <strong>WEIRD Lab</strong>, supervised by PI
+          <strong>Abhishek Gupta</strong>, as Robot Learning Researcher
+          (Jan 2026 – present).
         </p>
+
         <p class="contact-inline">
           <a href="mailto:vtevy@uw.edu">vtevy@uw.edu</a>
           <a href="https://www.linkedin.com/in/vattanary-tevy" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/VattanaryT" target="_blank" rel="noopener">GitHub</a>
         </p>
       </div>
     </section>
 
-    <h2 class="page-title" id="experience">Experience</h2>
-    <p class="page-subtitle">I work on robot learning, from simulation ablations to hardware evaluation.</p>
+    <div class="info-grid">
+      <section class="about-section">
+        <h2>Education</h2>
+        <p><strong>M.S. Mechanical Engineering</strong><br />Data Science &amp; Mechatronics · University of Washington · Jun 2026</p>
+        <p><strong>B.S. Mechanical Engineering</strong><br />Mechatronics &amp; Applied Mathematics · University of Washington · Jun 2024</p>
+      </section>
 
+      <section class="about-section">
+        <h2>Honors</h2>
+        <p>Amazon Robotics Research Fellowship<br />University of Washington, 2024–2025 · awarded for UW Sun Lab work</p>
+      </section>
+    </div>
+
+    <section class="about-section">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <dl class="skill-group">
+          <dt>ML &amp; robot learning</dt>
+          <dd>PyTorch (CUDA), Diffusion Policy, ACT, imitation learning, multimodal policies, computer vision, statistical testing, GPU cluster (SLURM)</dd>
+        </dl>
+        <dl class="skill-group">
+          <dt>Simulation &amp; robotics</dt>
+          <dd>MuJoCo (parametric sim and ablations), ROS2, UR5e, closed-loop policy execution on existing ACP admittance / impedance controllers, checkpoint evaluation</dd>
+        </dl>
+        <dl class="skill-group">
+          <dt>Hardware &amp; sensing</dt>
+          <dd>F/T sensors, RGB-D cameras, high-speed cameras, InGaAs spectrometer, DAQ, laser profilometry</dd>
+        </dl>
+        <dl class="skill-group">
+          <dt>Software &amp; documentation</dt>
+          <dd>Python, SQL, AWS S3, Linux, Bash, Git, PyQt, SolidWorks (prototype fixtures), Duro PDM (BOM management)</dd>
+        </dl>
+      </div>
+    </section>
+
+    <h2 class="page-title" id="work">Selected work</h2>
+
+    <!-- 1. WEIRD Lab -->
     <article class="project-block" id="weird-lab">
       <div class="project-block-header">
         <div>
           <h3>Force-aware diffusion policy for contact-rich manipulation</h3>
-          <p class="project-block-role">WEIRD Lab, University of Washington, Robot Learning Researcher, Jan 2026 to Present</p>
+          <p class="project-block-role">WEIRD Lab, University of Washington · Robot Learning Researcher · Jan 2026 – present</p>
         </div>
       </div>
-      <a class="video-card" href="projects/weird-lab.html">
-        <img src="assets/img/weird_eval_poster.jpg" alt="Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e" />
-      </a>
-      <p class="project-block-caption">Preliminary hardware trial at 2x speed, my policy sweeping a curved mold on a UR5e</p>
+      <div class="stack-bar">
+        <span class="on">Hardware</span><span class="on">Sensing</span><span class="on">Control</span><span class="on">Learning</span><span class="on">Deployment</span>
+      </div>
+      <div class="project-block-visuals img-2">
+        <video src="assets/img/stringer_layup.mp4" muted playsinline loop autoplay></video>
+        <video src="assets/img/geodude_gello_tool.mp4" muted playsinline loop autoplay></video>
+      </div>
       <p class="project-block-summary">
-        I designed an action space that expresses the policy's movements relative to the part's surface, for a diffusion policy on a UR5e that presses and sweeps along curved molds like those used in composite layup.
+        Imitation learning for contact-rich manipulation on a UR5e, with composite
+        layup as one testbed. Surface-frame hybrid force/velocity diffusion policy,
+        trained and evaluated in MuJoCo and run on hardware atop existing
+        low-level controllers.
       </p>
       <ul class="project-block-bullets">
-        <li>I built a MuJoCo experiment and ablation pipeline with parametric molds and scripted expert demos.</li>
-        <li>Tested without retraining on 12 held-out sim molds (5 seeds), it reached 90.7% coverage at about 21 N, versus 65.5% with spikes above 100 N for standard Diffusion Policy.</li>
-        <li>In three preliminary hardware trials on an unseen mold, the policy held contact through the full ~0.63 m pass, where the standard Diffusion Policy baseline lost contact.</li>
+        <li><strong>Simulation:</strong> Zero-shot on 12 held-out molds, about 91% coverage vs. about 66% for a standard Diffusion Policy baseline.</li>
+        <li><strong>Hardware:</strong> Preliminary transfer (n=3) on an unseen mold. The surface-frame policy held contact through the pass; the base-frame baseline lost contact partway through.</li>
       </ul>
       <div class="project-block-footer">
-        <span class="project-block-tags"><span>Diffusion Policy</span><span>Imitation Learning</span><span>MuJoCo</span><span>UR5e</span></span>
-        <a href="projects/weird-lab.html" class="project-block-link">Details</a>
+        <span class="project-block-tags"><span>Diffusion Policy</span><span>Imitation Learning</span><span>MuJoCo</span><span>UR5e</span><span>ROS2</span></span>
+        <a href="projects/weird-lab.html" class="project-block-link">Details →</a>
       </div>
     </article>
 
+    <!-- 2. Amazon Robotics -->
     <article class="project-block" id="amazon-robotics">
       <div class="project-block-header">
         <div>
-          <h3>Stereo-camera perception failures</h3>
-          <p class="project-block-role">Amazon Robotics, Robotics Data Scientist Intern, Sep 2025 to Dec 2025</p>
+          <h3>Production robotic perception failure analysis</h3>
+          <p class="project-block-role">Amazon Robotics · Robotics Machine Learning Data Scientist Intern · Sep – Dec 2025</p>
         </div>
       </div>
+      <div class="stack-bar">
+        <span>Hardware</span><span class="on">Sensing</span><span>Control</span><span class="on">Learning</span><span class="on">Deployment</span>
+      </div>
       <p class="project-block-summary">
-        I found the root cause of month-long stereo-camera perception failures in production data in under two weeks, which unblocked the engineering fix.
+        Failure analysis and evaluation of a production stereo-camera robotic
+        perception system under real-world noise.
       </p>
       <ul class="project-block-bullets">
-        <li>I built Python data pipelines on AWS S3 and SQL for the team's perception monitoring and alerting.</li>
-        <li>I defined perception consistency checks and thresholds across segmentation, depth, and object dimensions.</li>
+        <li><strong>Outcome:</strong> Root cause confirmed in under two weeks, unblocking the engineering fix. Python pipelines over AWS S3 and SQL stayed in place for production monitoring and alerting.</li>
+        <li><strong>Note:</strong> Confidential work, described at a high level.</li>
       </ul>
       <div class="project-block-footer">
-        <span class="project-block-tags"><span>Computer Vision</span><span>Statistical Testing</span><span>Python</span><span>AWS S3</span><span>SQL</span></span>
+        <span class="project-block-tags"><span>Perception</span><span>Statistical Testing</span><span>Python</span><span>AWS S3</span><span>SQL</span></span>
+        <a href="projects/amazon-robotics.html" class="project-block-link">Details →</a>
       </div>
     </article>
 
+    <!-- 3. PowerLight -->
+    <article class="project-block" id="powerlight">
+      <div class="project-block-header">
+        <div>
+          <h3>Prototype PV-cell characterization subsystems</h3>
+          <p class="project-block-role">PowerLight Technologies · Mechanical Engineering Intern · Jun – Sep 2025</p>
+        </div>
+      </div>
+      <div class="stack-bar">
+        <span class="on">Hardware</span><span class="on">Sensing</span><span>Control</span><span>Learning</span><span class="on">Deployment</span>
+      </div>
+      <div class="project-block-visuals img-1">
+        <img src="assets/img/powerlight_setup.jpg" alt="Prototype PV-cell test setup" />
+      </div>
+      <p class="project-block-summary">
+        Built basic prototypes and prototype subsystems of an automated PV-cell
+        test machine: high-speed cameras, an InGaAs spectrometer, DAQ, SolidWorks
+        fixtures, and a PyQt GUI.
+      </p>
+      <div class="project-block-footer">
+        <span class="project-block-tags"><span>DAQ</span><span>PyQt</span><span>SolidWorks</span><span>Spectrometer</span></span>
+        <a href="projects/powerlight.html" class="project-block-link">Details →</a>
+      </div>
+    </article>
+
+    <!-- 4. Sun Lab -->
     <article class="project-block" id="sun-lab">
       <div class="project-block-header">
         <div>
           <h3>Self-driving thin-film deposition lab</h3>
-          <p class="project-block-role">UW Sun Lab, ML Engineer and Researcher, 2024 to 2025</p>
+          <p class="project-block-role">UW Sun Lab · ML Engineer &amp; Researcher · Amazon Robotics Research Fellow · 2024 – 2025</p>
         </div>
       </div>
-      <div class="project-block-visuals img-full">
-        <img src="assets/img/mara_architecture.png" alt="Diagram of the lab color pipeline and thin-film workflow" />
+      <div class="stack-bar">
+        <span>Hardware</span><span class="on">Sensing</span><span>Control</span><span class="on">Learning</span><span class="on">Deployment</span>
+      </div>
+      <div class="project-block-visuals">
+        <img src="assets/img/mara_architecture.png" alt="MARA system architecture" />
+        <video src="assets/img/mara_demo.mp4" muted playsinline loop autoplay></video>
+        <img src="assets/img/mara_workflow.jpg" alt="MARA experiment workflow" />
       </div>
       <p class="project-block-summary">
-        I built automated data pipelines and an RGB computer-vision concentration monitor that fed closed-loop decisions in a self-driving thin-film deposition lab.
+        Automated ML and data pipelines, plus RGB computer-vision concentration
+        monitoring, for closed-loop decisions in a self-driving thin-film
+        deposition lab.
       </p>
       <ul class="project-block-bullets">
-        <li>I used Opentrons and Python to keep the lab running unattended.</li>
+        <li><strong>Outcome:</strong> Replaced manual spot-checks with continuous automated feedback and was adopted into active deposition workflows.</li>
+        <li><strong>Award:</strong> Amazon Robotics Research Fellowship (2024–2025), awarded for this work.</li>
       </ul>
       <div class="project-block-footer">
-        <span class="project-block-tags"><span>Computer Vision</span><span>Opentrons</span><span>Python</span></span>
+        <span class="project-block-tags"><span>Computer Vision</span><span>Closed-Loop Autonomy</span><span>Opentrons</span><span>Python</span></span>
+        <a href="projects/sun-lab.html" class="project-block-link">Details →</a>
       </div>
     </article>
 
-    <article class="project-block" id="powerlight">
-      <div class="project-block-header">
-        <div>
-          <h3>Prototype PV-cell test rig</h3>
-          <p class="project-block-role">PowerLight Technologies, Mechanical Engineering Intern, Kent WA, Jun 2025 to Sep 2025</p>
-        </div>
-      </div>
-      <div class="project-block-visuals img-1">
-        <img src="assets/img/powerlight_setup.jpg" alt="Prototype PV-cell test rig" />
-      </div>
-      <p class="project-block-summary">
-        I built basic prototypes of a PV-cell test rig to automate manual testing.
-      </p>
-      <ul class="project-block-bullets">
-        <li>I designed prototype alignment fixtures in SolidWorks and built a PyQt GUI for running test sequences and logging sensor data.</li>
-      </ul>
-      <div class="project-block-footer">
-        <span class="project-block-tags"><span>DAQ</span><span>PyQt</span><span>SolidWorks</span></span>
-      </div>
-    </article>
-
+    <!-- Publications -->
     <section class="minor-section" id="publications">
       <h2>Publications</h2>
-      <p>I co-authored an ICLR 2027 paper on VLA mid-training.</p>
       <ul class="pub-list">
         <li>
           Kshitiz, Z. Hu, R. Wu, Y. Li, Y. Zhang, <strong>V. Tevy</strong>, K. Tayal, S. Yin, A. Onol, K. Arora, D. Shah, A. Gupta, Z. Erickson, A. Kumar.
           "Building Exploratory Robot VLAs via Adversarial Mid-Training."
-          Accepted at ICLR 2027.
-          <span class="pub-contrib">My contribution was collecting laundry-folding demonstration data, running mid-training experiments, and running inference and evals.</span>
+          <em>Accepted at ICLR 2027.</em>
         </li>
       </ul>
 
@@ -151,67 +205,47 @@
         <li>
           I. Pelivanov, R. Shang, <strong>V. Tevy</strong>, S. Smith, H. Chan, T. Fiorillo, M. O'Donnell.
           "Real-time, fast-sweep, hand-held spectroscopic photoacoustic/ultrasound (PAUS) imaging with fluence compensation, motion correction, and clutter removal."
-          J. Acoust. Soc. Am. 158(4_Supplement), A65, 2025.
+          <em>J. Acoust. Soc. Am.</em> 158(4_Supplement), A65, 2025.
           <a href="https://doi.org/10.1121/10.0040140" target="_blank" rel="noopener">doi:10.1121/10.0040140</a>
         </li>
         <li>
           R. Shang, P. Lorraine, S. Smith, H. Chan, <strong>V. Tevy</strong>, I. Pelivanov, M. O'Donnell.
           "Real-time spectroscopic photoacoustic/ultrasound (PAUS) imaging integrated on a commercial scanner."
-          SPIE Photonics West, San Francisco, CA, Jan 2025.
+          <em>SPIE Photonics West</em>, San Francisco, CA, Jan 2025.
           <a href="https://doi.org/10.1117/12.3042385" target="_blank" rel="noopener">doi:10.1117/12.3042385</a>
         </li>
       </ul>
     </section>
 
-    <section class="minor-section" id="earlier-projects">
-      <h2>Earlier projects</h2>
-      <p>These are earlier projects from before my robot-learning work.</p>
+    <!-- Earlier work -->
+    <section class="minor-section" id="earlier-work">
+      <h2>Earlier work</h2>
+      <p>Earlier mechanical design, mechatronics, and systems work, kept for reference.</p>
       <ul class="minor-list">
-        <li id="uwamit">
-          <strong>Photoacoustic ultrasound imaging system.</strong>
-          I worked on mechanical design and data acquisition for a portable photoacoustic ultrasound imaging system. Related conference presentations are listed under <a href="#publications">Publications</a>.
-          <span class="meta">uWAMIT, Jun 2024 to Mar 2025</span>
+        <li>
+          <strong><a href="projects/uwamit.html">Portable photoacoustic ultrasound (PAUS) imaging system.</a></strong>
+          Mechanical design and mechatronics on a portable PAUS system with GE HealthCare.
+          <span class="meta">uWAMIT · Jun 2024 – Mar 2025</span>
         </li>
-        <li id="washington-hyperloop">
-          <strong>Tunnel boring machine.</strong>
-          I integrated firmware, motors, sensing, and telemetry on a student-team tunnel boring machine. I also turned competition requirements into specs the team could design against.
-          <span class="meta">Washington Hyperloop, Jan 2024 to Apr 2025</span>
+        <li>
+          <strong><a href="projects/washington-hyperloop.html">Tunnel boring machine for national competition.</a></strong>
+          Student-team tunnel boring machine. Won the Cutterhead Mini-Competition.
+          <span class="meta">Washington Hyperloop · Jan 2024 – Apr 2025</span>
         </li>
-        <li id="boeing-arc">
-          <strong>Probe end-effector for composite inspection.</strong>
-          I worked on robotic ultrasonic inspection of curved composite parts, where existing probes produced geometric artifacts. I redesigned the probe end-effector with a two-curve geometry.
-          <span class="meta">Boeing Advanced Research Center, May 2023 to Jun 2024</span>
+        <li>
+          <strong><a href="projects/boeing-arc.html">Probe end-effector for composite ultrasonic inspection.</a></strong>
+          Two-curve probe geometry for scanning curved composite parts.
+          <span class="meta">Boeing Advanced Research Center · May 2023 – Jun 2024</span>
         </li>
-        <li id="design-build-fly">
-          <strong>Design Build Fly.</strong>
-          Landing gear lead.
+        <li>
+          <strong><a href="projects/design-build-fly.html">Landing gear lead, Design Build Fly.</a></strong>
+          Concept trade study, CAD, and FEA for a fully removable one-piece gear.
+        </li>
+        <li>
+          <strong><a href="projects/anti-sway.html">Anti-sway control for a crane system.</a></strong>
+          Undergraduate mechatronics project integrating sensor, controller, and actuator on a crane.
         </li>
       </ul>
-    </section>
-
-    <section class="about-section minor-section" id="education">
-      <h2>Education</h2>
-      <p><strong>MS in Mechanical Engineering</strong><br />Data Science and Mechatronics, University of Washington, June 2026</p>
-      <p>Coursework includes Reinforcement Learning for Robotics, Deep Learning for Computer Vision, and Data-Driven Dynamical Systems.</p>
-      <p><strong>BS in Mechanical Engineering</strong><br />Mechatronics and Applied Mathematics, University of Washington, June 2024</p>
-    </section>
-
-    <section class="about-section" id="skills">
-      <h2>Skills</h2>
-      <div class="skill-groups">
-        <dl class="skill-group">
-          <dt>ML and Robot Learning</dt>
-          <dd>PyTorch (CUDA), Diffusion Policy, ACT, Imitation Learning, VLA mid-training/evaluation, Computer Vision, Statistical Testing, GPU Cluster (SLURM)</dd>
-        </dl>
-        <dl class="skill-group">
-          <dt>Simulation and Robotics</dt>
-          <dd>MuJoCo, UR5e, ROS2 (basics), Running learned policies on existing force controllers</dd>
-        </dl>
-        <dl class="skill-group">
-          <dt>Software and Hardware</dt>
-          <dd>Python, SQL, AWS S3, Linux, Bash, Git, F/T Sensors, RGB-D Cameras, Laser Profilometry, DAQ, PyQt</dd>
-        </dl>
-      </div>
     </section>
   </main>
 
@@ -220,10 +254,10 @@
       <a href="mailto:vtevy@uw.edu">vtevy@uw.edu</a>
       <a href="https://www.linkedin.com/in/vattanary-tevy" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/VattanaryT" target="_blank" rel="noopener">GitHub</a>
-      <a href="resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202701020010" target="_blank" rel="noopener">Resume</a>
-      <a href="resume/Vattanary_Tevy_Resume_Deployment.pdf?v=202701020010" target="_blank" rel="noopener">Deployment resume</a>
+      <a href="resume/Vattanary_Tevy_Resume_Robotics.pdf?v=202612312320" target="_blank" rel="noopener">Resume (robot learning)</a>
+      <a href="resume/Vattanary_Tevy_Resume_Deployment.pdf?v=202612312320" target="_blank" rel="noopener">Resume (deployment)</a>
     </p>
-    <p>Vattanary Tevy, Seattle, Washington</p>
+    <p>Vattanary Tevy · Seattle, Washington</p>
   </footer>
 
   <script src="assets/js/main.js"></script>
