@@ -507,6 +507,30 @@ main {
   object-fit: contain;
 }
 
+.sun-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.sun-gallery img,
+.sun-gallery video {
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  display: block;
+  background: var(--surface);
+}
+
+.sun-gallery video {
+  background: var(--border);
+}
+
 .project-block-visuals video {
   background: var(--border);
 }
@@ -1045,6 +1069,10 @@ footer.site-footer .contact-inline {
   }
 
   .project-block-visuals.img-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .sun-gallery {
     grid-template-columns: 1fr;
   }
 }
